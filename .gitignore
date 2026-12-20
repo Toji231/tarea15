@@ -1,0 +1,6 @@
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+
+# JDK incluido accidentalmente en la carpeta del ejercicio
+/programacion_tradicional/oracleJdk-27/
